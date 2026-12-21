@@ -1,0 +1,9 @@
+{
+  "budget_units": 30,
+  "jobs": [
+    {"id": "wide", "state": "settled", "quoted_units": 10, "charged_units": 9, "provider_job_id": "demo-1"},
+    {"id": "walk", "state": "submitted", "quoted_units": 6, "provider_job_id": "demo-2"},
+    {"id": "close", "state": "uncertain", "quoted_units": 5},
+    {"id": "insert", "state": "draft", "quoted_units": 4}
+  ]
+}
