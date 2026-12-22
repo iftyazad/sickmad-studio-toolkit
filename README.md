@@ -29,8 +29,10 @@ location in that project. Keep the scripts, examples and references with it.
 | [`/plan-short-video`](.claude/skills/plan-short-video/SKILL.md) | A frame-based shot plan, a silent-playback review and a list of decisions to approve before production. |
 | [`/audit-video-export`](.claude/skills/audit-video-export/SKILL.md) | A local FFprobe report on dimensions, frame count, average frame rate and audio, followed by a playback check. |
 | [`/resume-video-generation`](.claude/skills/resume-video-generation/SKILL.md) | A review of completed takes, unresolved provider jobs and budget headroom before another request. |
+| [`/audit-explainer-evidence`](.claude/skills/audit-explainer-evidence/SKILL.md) | A dated claim register with source-origin and freshness checks. |
+| [`/check-audio-delivery`](.claude/skills/check-audio-delivery/SKILL.md) | An FFmpeg report on integrated loudness and true peak, followed by a listening pass. |
 
 The examples are fictional. Python 3.10+ runs the helper scripts.
-The export auditor requires FFprobe. The integration tests also use FFmpeg.
+The export auditor requires FFprobe. The audio checker and integration tests use FFmpeg.
 
 Run `python3 -m unittest discover -s tests -v` to check the caption tool and skill helpers.

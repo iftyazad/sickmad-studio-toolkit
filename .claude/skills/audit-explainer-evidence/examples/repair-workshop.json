@@ -1,0 +1,10 @@
+{
+  "sources": [
+    {"id": "organizer", "url": "https://example.org/workshop", "origin": "workshop organizer", "checked_at": "2025-07-01T14:00:00Z"},
+    {"id": "venue", "url": "https://example.org/venue", "origin": "community center", "checked_at": "2025-07-01T13:00:00Z"}
+  ],
+  "claims": [
+    {"id": "opening", "kind": "fact", "line": "The workshop opens at ten.", "sources": ["organizer", "venue"], "recheck_hours": 4, "minimum_origins": 2},
+    {"id": "demo", "kind": "illustration", "line": "A loose chair knob in a staged repair.", "sources": [], "on_screen_note": "Demonstration"}
+  ]
+}
